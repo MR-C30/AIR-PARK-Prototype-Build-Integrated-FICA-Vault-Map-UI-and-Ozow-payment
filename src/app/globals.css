@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-white text-slate-900 antialiased;
+}
+
+.airpark-gradient {
+  background: linear-gradient(135deg, #6b00c2 0%, #3b0077 60%, #140022 100%);
+}
+
+.airpark-card {
+  @apply rounded-2xl border border-slate-200 bg-white shadow-sm;
+}

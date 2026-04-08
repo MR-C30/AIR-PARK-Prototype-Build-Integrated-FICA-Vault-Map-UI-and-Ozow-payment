@@ -1,0 +1,1 @@
+Build the main Driver Dashboard. I need it to fetch all bookings for the current auth.uid(). Use the BookingCard component we discussed. If there are no bookings, show a 'Find Parking' CTA button in Gold (#FFD700) with a Deep Purple (#6B00C2) background."
