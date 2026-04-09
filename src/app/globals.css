@@ -3,17 +3,29 @@
 @tailwind utilities;
 
 :root {
-  color-scheme: light;
+  --background: #0A0015;
+  --foreground: #ffffff;
 }
 
 body {
-  @apply bg-white text-slate-900 antialiased;
+  background-color: #0A0015;
+  color: #ffffff;
 }
 
-.airpark-gradient {
-  background: linear-gradient(135deg, #6b00c2 0%, #3b0077 60%, #140022 100%);
-}
-
-.airpark-card {
-  @apply rounded-2xl border border-slate-200 bg-white shadow-sm;
+@layer utilities {
+  .bg-ink {
+    background-color: #0A0015;
+  }
+  .text-silver {
+    color: #C0C0C0;
+  }
+  .glow-purple {
+    box-shadow: 0 0 40px -10px rgba(107, 0, 194, 0.6);
+  }
+  .glass {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
 }
