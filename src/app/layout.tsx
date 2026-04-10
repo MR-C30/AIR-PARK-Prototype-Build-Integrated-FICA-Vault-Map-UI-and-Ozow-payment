@@ -1,21 +1,24 @@
-import type { Metadata } from "next";
-import "./globals.css";
-import { SonnerToaster } from "@/components/ui/sonner";
+import './globals.css'
+import { Inter } from 'next/font/google'
 
-export const metadata: Metadata = {
-  title: "AirPark | Peer-to-peer parking in Johannesburg",
-  description: "Find and host trusted parking spaces across Johannesburg."
-};
+const inter = Inter({ subsets: ['latin'] })
+
+export const metadata = {
+  title: 'Air Park | Secure Parking Terminal',
+  description: 'High-security vehicle logistics',
+}
 
 export default function RootLayout({
-  children
-}: Readonly<{ children: React.ReactNode }>) {
+  children,
+}: {
+  children: React.ReactNode
+}) {
   return (
     <html lang="en">
-      <body>
+      <body className={`${inter.className} bg-[#06020A]`}>
+        {/* We keep this empty so the Dashboard has full control */}
         {children}
-        <SonnerToaster />
       </body>
     </html>
-  );
+  )
 }

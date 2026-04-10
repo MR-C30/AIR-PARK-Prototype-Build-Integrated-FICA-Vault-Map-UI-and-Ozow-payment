@@ -3,29 +3,25 @@
 @tailwind utilities;
 
 :root {
-  --background: #0A0015;
-  --foreground: #ffffff;
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 6, 2, 10;
+  --background-end-rgb: 0, 0, 0;
 }
 
 body {
-  background-color: #0A0015;
-  color: #ffffff;
+  color: rgb(var(--foreground-rgb));
+  background: black;
+  font-family: 'Inter', sans-serif;
 }
 
-@layer utilities {
-  .bg-ink {
-    background-color: #0A0015;
-  }
-  .text-silver {
-    color: #C0C0C0;
-  }
-  .glow-purple {
-    box-shadow: 0 0 40px -10px rgba(107, 0, 194, 0.6);
-  }
-  .glass {
-    background: rgba(255, 255, 255, 0.03);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-  }
+/* Custom Gold Scrollbar for that Premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #06020A;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 10px;
 }

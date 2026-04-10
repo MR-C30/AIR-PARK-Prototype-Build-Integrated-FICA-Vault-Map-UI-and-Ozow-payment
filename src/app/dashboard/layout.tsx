@@ -1,8 +1,3 @@
-import { redirect } from "next/navigation";
-import { requireDashboardUser } from "@/lib/auth-server";
-
-export default async function DashboardLayout({ children }: { children: React.ReactNode }) {
-  const user = await requireDashboardUser();
-  if (!user) redirect("/auth");
-  return <>{children}</>;
-}
+import type { Metadata } from "next";
+import { Inter, Syncopate } from "next/font/google";
+import "./globals.css"; // Ensure this path correctly points to your CSS file
